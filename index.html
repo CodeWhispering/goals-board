@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f4f1ea" />
+    <meta name="description" content="Objetivos e resultados-chave por trimestre, com check-ins semanais, projeção de ritmo e revisão de fim de ciclo." />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <title>Metas</title>
+  </head>
+  <body data-state="carregando">
+    <form class="keybar" id="keybar" hidden>
+      <label>Chave de acesso <input type="password" id="key" autocomplete="current-password" required /></label>
+      <button class="btn">Entrar</button>
+      <span id="key-msg"></span>
+    </form>
+    <header class="bar">
+      <p class="brand"><span class="brand__mark" aria-hidden="true"></span>Metas</p>
+      <label class="cycle-pick">
+        <span class="sr-only">Ciclo</span>
+        <select id="cycle"></select>
+      </label>
+      <div class="bar__acts">
+        <button type="button" class="btn btn--ghost" id="new-cycle">Novo ciclo</button>
+        <button type="button" class="btn btn--ghost" id="open-archived">Arquivados</button>
+        <a class="btn btn--ghost" id="export" href="#" download>CSV</a>
+        <label class="who">Você <input id="who" maxlength="60" placeholder="seu nome" autocomplete="name" /></label>
+      </div>
+    </header>
+
+    <main class="page">
+      <section class="hero" aria-labelledby="cycle-title">
+        <div>
+          <h1 id="cycle-title">Carregando…</h1>
+          <p class="hero__sub" id="cycle-sub"></p>
+          <div class="timebar" id="timebar" aria-hidden="true"><span></span></div>
+        </div>
+        <dl class="kpis" id="kpis"></dl>
+      </section>
+      <p class="banner" id="banner" hidden></p>
+
+      <div class="list-head">
+        <h2>Objetivos</h2>
+        <button type="button" class="btn" id="new-goal">+ Novo objetivo</button>
+      </div>
+      <ol class="goals" id="goals"></ol>
+      <div class="empty" id="empty" hidden>
+        <p class="empty__big">Nenhum objetivo neste ciclo.</p>
+        <p>Comece com dois ou três: o que precisa ser verdade no fim do ciclo?</p>
+      </div>
+    </main>
+
+    <aside class="drawer" id="drawer" hidden aria-labelledby="drawer-title">
+      <div class="drawer__head">
+        <h2 id="drawer-title"></h2>
+        <button type="button" class="icon" id="drawer-close" aria-label="Fechar">×</button>
+      </div>
+      <div id="drawer-body"></div>
+    </aside>
+    <p class="toast" id="toast" role="status" hidden></p>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

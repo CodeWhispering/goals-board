@@ -2,7 +2,7 @@
 
 # Quadro de Metas
 
-[![Testes](https://github.com/NullVulp/goals-board/actions/workflows/testes.yml/badge.svg)](https://github.com/NullVulp/goals-board/actions/workflows/testes.yml)
+[![Testes](https://github.com/CodeWhispering/goals-board/actions/workflows/testes.yml/badge.svg)](https://github.com/CodeWhispering/goals-board/actions/workflows/testes.yml)
 
 Objetivos e resultados-chave (o formato conhecido como OKR) organizados por ciclo, normalmente um trimestre. Cada semana você faz um check-in, e o quadro compara o progresso com o tempo que já passou para dizer se a meta está no ritmo, pede atenção ou está em risco. No fim do ciclo vem a revisão: o que funcionou, o que fica de aprendizado e quais objetivos seguem para o próximo ciclo. Front-end em JavaScript puro com Vite; API em Node.js com SQLite (`node:sqlite`), sem dependências em produção.
 
